@@ -6,7 +6,9 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>练习 2 · 商品卡片列表</Text>
-      <Text style={styles.hint}>用 ScrollView + Flexbox 还原商品卡片;把卡片抽成 ProductCard 组件。</Text>
+      <Text style={styles.hint}>
+        用 ScrollView + Flexbox 还原商品卡片;把卡片抽成 ProductCard 组件。
+      </Text>
       <Text style={styles.hint}>需求与验收标准见 docs/实战练习.md</Text>
       <StatusBar style="auto" />
     </View>

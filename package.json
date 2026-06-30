@@ -11,12 +11,23 @@
     "05": "pnpm --filter 05-todo-expense start",
     "ios:01": "pnpm --filter 01-business-card ios",
     "doctor": "pnpm -r exec npx expo-doctor || true",
-    "typecheck": "pnpm -r exec tsc --noEmit"
+    "typecheck": "pnpm -r exec tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "pnpm": {
     "onlyBuiltDependencies": [
       "esbuild",
-      "@swc/core"
+      "@swc/core",
+      "unrs-resolver"
     ]
+  },
+  "devDependencies": {
+    "eslint": "^9.39.4",
+    "eslint-config-expo": "^56.0.4",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.9.4"
   }
 }

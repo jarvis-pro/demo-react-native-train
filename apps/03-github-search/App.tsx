@@ -6,7 +6,10 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>练习 3 · GitHub 用户搜索</Text>
-      <Text style={styles.hint}>TextInput 受控输入 + fetch 请求 + FlatList 渲染结果,带 loading 与错误处理。</Text>
+      <Text style={styles.hint}>
+        TextInput 受控输入 + fetch 请求 + FlatList 渲染结果,带 loading
+        与错误处理。
+      </Text>
       <Text style={styles.hint}>需求与验收标准见 docs/实战练习.md</Text>
       <StatusBar style="auto" />
     </View>

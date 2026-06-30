@@ -6,7 +6,10 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>练习 5 · Todo / 记账(综合)</Text>
-      <Text style={styles.hint}>综合:CRUD + AsyncStorage 持久化 + Animated 动画 + 多页面导航 + 一个组件测试。</Text>
+      <Text style={styles.hint}>
+        综合:CRUD + AsyncStorage 持久化 + Animated 动画 + 多页面导航 +
+        一个组件测试。
+      </Text>
       <Text style={styles.hint}>需求与验收标准见 docs/实战练习.md</Text>
       <StatusBar style="auto" />
     </View>

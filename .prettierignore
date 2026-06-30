@@ -1,0 +1,11 @@
+node_modules
+**/node_modules
+**/.expo
+**/dist
+**/web-build
+**/android
+**/ios
+**/assets
+pnpm-lock.yaml
+# 文档为手写中文,保持原样不自动格式化
+docs

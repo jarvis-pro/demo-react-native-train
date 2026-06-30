@@ -6,7 +6,9 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>练习 4 · 电影浏览(多页面)</Text>
-      <Text style={styles.hint}>用 React Navigation 搭 列表→详情 两页,route.params 传参,可加底部标签栏。</Text>
+      <Text style={styles.hint}>
+        用 React Navigation 搭 列表→详情 两页,route.params 传参,可加底部标签栏。
+      </Text>
       <Text style={styles.hint}>需求与验收标准见 docs/实战练习.md</Text>
       <StatusBar style="auto" />
     </View>

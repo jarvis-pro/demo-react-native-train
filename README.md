@@ -62,9 +62,26 @@ pnpm doctor      # 所有 app expo-doctor
 - Metro 打包、热重载全程本地,无需网络
 
 ⚠️ 离线限制:
+
 - **Android** 暂不可用(本机无 JDK/Android Studio,且离线无法装 Android 版 Expo Go)。需要时联网安装 JDK + Android Studio。
 - 练习3 GitHub 搜索、练习4 拉取电影数据等**需要网络的功能**,离线时自然无法请求真实接口(可改用本地 mock 数据练习)。
 - 真机预览需手机已装 Expo Go 且与电脑同一局域网。
+
+## 代码规范(ESLint + Prettier)
+
+根目录统一配置,覆盖所有 app 与 packages:
+
+- **ESLint**(`eslint.config.js`,flat config):基于 Expo 官方规则集 `eslint-config-expo`,查漏 RN 常见错误(漏 key、未用变量、hooks 依赖等)。注意 Expo SDK 56 对应 **ESLint 9**(不可升级到 10,插件尚不兼容)。
+- **Prettier**(`.prettierrc`):单引号、加分号、`trailingComma: all`、行宽 80;格式与 lint 分离,`eslint-config-prettier` 已关闭冲突规则。`docs/` 为手写中文,已在 `.prettierignore` 中排除。
+
+```bash
+pnpm lint            # 检查
+pnpm lint:fix        # 自动修可修的
+pnpm format          # 用 Prettier 格式化
+pnpm format:check    # 只检查格式不改文件
+```
+
+> 提示:可在编辑器装 ESLint / Prettier 插件,开启「保存时格式化」,获得即时反馈。
 
 ## 包管理约定
 
