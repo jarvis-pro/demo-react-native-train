@@ -4,12 +4,12 @@
   "private": true,
   "description": "React Native 学习用 monorepo:每个实战练习一个独立 Expo app",
   "scripts": {
+    "00": "pnpm --filter 00-demo start",
     "01": "pnpm --filter 01-business-card start",
     "02": "pnpm --filter 02-product-cards start",
     "03": "pnpm --filter 03-github-search start",
     "04": "pnpm --filter 04-movie-app start",
     "05": "pnpm --filter 05-todo-expense start",
-    "ios:01": "pnpm --filter 01-business-card ios",
     "doctor": "pnpm -r exec npx expo-doctor || true",
     "typecheck": "pnpm -r exec tsc --noEmit",
     "lint": "eslint .",

@@ -10,6 +10,7 @@ React Native 学习用 **monorepo**(pnpm workspaces)。每个实战练习一个�
 ```
 .
 ├── apps/
+│   ├── 00-demo/             范例 app(可运行参照,把 RN 地基组件全用一遍;先抄通再做练习)
 │   ├── 01-business-card/    练习1 个人名片页
 │   ├── 02-product-cards/    练习2 商品卡片列表
 │   ├── 03-github-search/    练习3 GitHub 用户搜索(fetch + FlatList)
@@ -20,14 +21,17 @@ React Native 学习用 **monorepo**(pnpm workspaces)。每个实战练习一个�
 ├── docs/                    中文学习资料(11 章 + 学习计划 + 实战练习)
 ├── pnpm-workspace.yaml
 ├── .npmrc                   node-linker=hoisted(RN/Metro 最稳妥)
-└── package.json            根:提供 01~05 启动快捷脚本
+└── package.json            根:提供 00~05 启动快捷脚本
 ```
+
+> **学习路径**:每个练习的 `App.tsx` 已改成「填空式脚手架」——数据、类型、文件结构和分步 `// TODO` 都给好了,你只需填核心逻辑,不会再面对一片空白。卡住时先看 `apps/00-demo`(从零讲透的可运行范例),再回看对应章节。脚手架**刻意不给完整答案**,自己写一遍才学得会。
 
 ## 运行
 
 需先全局安装一次 Expo Go(本机 iOS 模拟器已预装)。在仓库根目录:
 
 ```bash
+pnpm 00          # 启动范例 app(建议先跑这个,把交互点一遍再读它的源码)
 pnpm 01          # 启动练习1(等价 pnpm --filter 01-business-card start)
 pnpm 02 / 03 / 04 / 05
 ```
