@@ -15,14 +15,20 @@ React Native 学习用 **monorepo**(pnpm workspaces)。每个实战练习一个�
 │   ├── 02-product-cards/    练习2 商品卡片列表
 │   ├── 03-github-search/    练习3 GitHub 用户搜索(fetch + FlatList)
 │   ├── 04-movie-app/        练习4 电影浏览(React Navigation 多页面)
-│   └── 05-todo-expense/     练习5 Todo/记账(存储+动画+测试 综合)
+│   ├── 05-todo-expense/     练习5 Todo/记账(存储+动画+测试 综合)
+│   ├── 06-device-lab/       练习6 设备能力(相机/定位/传感器/通知)  ← 深度
+│   ├── 07-gesture-motion/   练习7 手势与动画(Reanimated + Gesture)  ← 深度
+│   ├── 08-data-layer/       练习8 数据层与存储(TanStack Query + SQLite)  ← 深度
+│   └── 09-rich-ui/          练习9 富 UI(SVG / FlashList / WebView)  ← 深度
 ├── packages/
 │   └── ui/                  共享组件库 @rn-train/ui(Card / AppButton)
 ├── docs/                    中文学习资料(11 章 + 学习计划 + 实战练习)
 ├── pnpm-workspace.yaml
 ├── .npmrc                   node-linker=hoisted(RN/Metro 最稳妥)
-└── package.json            根:提供 00~05 启动快捷脚本
+└── package.json            根:提供 00~09 启动快捷脚本
 ```
+
+> **深度能力轨道(06~09)**:在「能独立做中小型 app」之后,这四个练习专门扩展「你能做什么」——调用设备能力、写跟手的手势动画、搭现代数据层、用富 UI 组件。对应文档 [docs 12~15 章](./docs/README.md#深度能力进阶1215)。这些 app 用到 `expo-camera`/`reanimated`/`expo-sqlite`/`react-native-svg` 等原生库,均兼容 Expo Go。
 
 > **学习路径**:每个练习的 `App.tsx` 已改成「填空式脚手架」——数据、类型、文件结构和分步 `// TODO` 都给好了,你只需填核心逻辑,不会再面对一片空白。卡住时先看 `apps/00-demo`(从零讲透的可运行范例),再回看对应章节。脚手架**刻意不给完整答案**,自己写一遍才学得会。
 
@@ -33,7 +39,8 @@ React Native 学习用 **monorepo**(pnpm workspaces)。每个实战练习一个�
 ```bash
 pnpm 00          # 启动范例 app(建议先跑这个,把交互点一遍再读它的源码)
 pnpm 01          # 启动练习1(等价 pnpm --filter 01-business-card start)
-pnpm 02 / 03 / 04 / 05
+pnpm 02 / 03 / 04 / 05         # 基础练习
+pnpm 06 / 07 / 08 / 09         # 深度能力练习
 ```
 
 或进入某个 app 目录:
